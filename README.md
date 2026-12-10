@@ -13,6 +13,6 @@ I'm Hector Moran, a Product Manager.
 I want to use GitHub to [your goal].
 
 ## Connect with me
-[My LinkedIn](your-linkedin-url)
+[[My LinkedIn](your-linkedin-url)](https://www.linkedin.com/in/hectormoran/)
 
 Inspired by [AI Product Academy](https://github.com/marilynika/ai-product-academy-toolkit).
